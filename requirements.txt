@@ -1,0 +1,5 @@
+django
+djangorestframework
+dj-rest-auth
+django-cors-headers
+django-filter
